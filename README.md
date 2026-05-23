@@ -25,6 +25,7 @@ A RESTful Web API built with ASP.NET Core that allows users to register, authent
 - JWT Authentication
 - C#
 - Swagger / OpenAPI
+- FluentAPI
 
 ---
 
